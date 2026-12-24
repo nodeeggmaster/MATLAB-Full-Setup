@@ -1,0 +1,23 @@
+{
+  "repo": "matlab-full-setup",
+  "product": "MATLAB",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://unaflore.co/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "matlab",
+    "engineering-software",
+    "numeric-computing",
+    "simulation-tools",
+    "scientific-computing",
+    "matrix-lab",
+    "windows-desktop"
+  ],
+  "site": "unaflore.co",
+  "product_title": "MATLAB Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
